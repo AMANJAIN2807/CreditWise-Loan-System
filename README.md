@@ -18,31 +18,31 @@
 
 ## Technologies Used
 
-Python, Jupyter Lab, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+- Python, Jupyter Lab, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 
-Machine Learning Algorithms
+- Machine Learning Algorithms
 
-Logistic Regression
+- Logistic Regression
 
-Naive Bayes
+- Naive Bayes
 
-K-Nearest Neighbors (KNN)
+- K-Nearest Neighbors (KNN)
 
-Data Preprocessing
+- Data Preprocessing
 
-Missing value handling
+- Missing value handling
 
-Label Encoding
+- Label Encoding
 
-One-Hot Encoding
+- One-Hot Encoding
 
-Feature Scaling
+- Feature Scaling
 
-Feature Engineering
+- Feature Engineering
 
-Model Evaluation
+- Model Evaluation
 
-Models are trained and evaluated to compare their prediction performance.
+- Models are trained and evaluated to compare their prediction performance.
 
 ## Project Structure
 
@@ -62,7 +62,4 @@ dataset.csv – Dataset used in the project
 
 # Author
 **Aman Jain**
-
-Aman Jain
-
-AI/ML Engineer | Data Scientist
+# AI/ML Engineer | Data Scientist
