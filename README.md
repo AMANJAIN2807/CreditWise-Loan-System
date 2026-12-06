@@ -60,6 +60,6 @@ dataset.csv – Dataset used in the project
 
 - Run the notebook cells sequentially.
 
-# Author
+## Author
 **Aman Jain**
-# AI/ML Engineer | Data Scientist
+**AI/ML Engineer | Data Scientist**
