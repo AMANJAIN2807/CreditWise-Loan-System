@@ -20,7 +20,7 @@
 
 - Python, Jupyter Lab, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 
-- Machine Learning Algorithms
+## Machine Learning Algorithms
 
 - Logistic Regression
 
@@ -28,7 +28,7 @@
 
 - K-Nearest Neighbors (KNN)
 
-- Data Preprocessing
+## Data Preprocessing
 
 - Missing value handling
 
@@ -40,7 +40,7 @@
 
 - Feature Engineering
 
-- Model Evaluation
+## Model Evaluation
 
 - Models are trained and evaluated to compare their prediction performance.
 
